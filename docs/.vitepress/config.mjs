@@ -18,15 +18,22 @@ export default defineConfig({
         // https://vitepress.dev/reference/default-theme-config
         nav: [
             {text: 'Home', link: '/'},
-            {text: 'Examples', link: '/markdown-examples'}
+            {text: '编程', link: '/markdown-examples'},
         ],
 
         sidebar: [
             {
-                text: 'Examples',
+                text: 'Java',
                 items: [
-                    {text: 'Markdown Examples', link: '/markdown-examples'},
-                    {text: 'Runtime API Examples', link: '/api-examples'}
+                    {text: 'Java基础', link: '/markdown-examples'},
+                    {text: 'Java高级', link: '/api-examples'}
+                ]
+            },
+            {
+                text: 'Python',
+                items: [
+                    {text: 'Python基础', link: '/cs-basic/计算机组成原理笔记'},
+                    {text: 'Python高级', link: '/api-examples'}
                 ]
             }
         ],
