@@ -1,13 +1,14 @@
 # Go
 
-## 主题说明
+Go 的优势在于语法简洁、并发原生和工程约束清晰，适合服务端开发和工具链编写。
 
-这里记录 Go 语言基础、并发模型、标准库与后端开发实践。
+## 核心文章
 
-## 建议拆分方向
+- [Go基础语法与工程布局](/programming/go/Go基础语法与工程布局)
+- [Goroutine与Channel入门](/programming/go/Goroutine与Channel入门)
 
-- 语法基础
-- 接口与组合
-- Goroutine 与 Channel
-- 常用标准库
-- 工程实践
+## 关注重点
+
+- 包、结构体与接口
+- goroutine 与 channel
+- 工程目录与依赖组织
