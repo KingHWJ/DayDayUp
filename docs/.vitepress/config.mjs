@@ -319,9 +319,9 @@ export default defineConfig({
     },
     themeConfig: {
         nav: [
-            {text: '首页', link: '/'},
+            {text: '<span class="nav-link-label nav-link-label--home">首页</span>', link: '/'},
             {
-                text: '编程语言',
+                text: '<span class="nav-link-label nav-link-label--programming">编程语言</span>',
                 items: [
                     {text: 'Java', link: '/programming/java/'},
                     {text: 'Python', link: '/programming/python/'},
@@ -332,7 +332,7 @@ export default defineConfig({
                 ]
             },
             {
-                text: '计算机基础',
+                text: '<span class="nav-link-label nav-link-label--cs-basic">计算机基础</span>',
                 items: [
                     {text: '数据结构与算法', link: '/cs-basic/algorithm/'},
                     {text: '计算机组成原理', link: '/cs-basic/organization/'},
@@ -342,7 +342,7 @@ export default defineConfig({
                 ]
             },
             {
-                text: '大数据',
+                text: '<span class="nav-link-label nav-link-label--bigdata">大数据</span>',
                 items: [
                     {text: 'Hadoop', link: '/bigdata/hadoop/'},
                     {text: 'Hive', link: '/bigdata/hive/'},
@@ -355,7 +355,7 @@ export default defineConfig({
                 ]
             },
             {
-                text: '开发工具',
+                text: '<span class="nav-link-label nav-link-label--tools">开发工具</span>',
                 items: [
                     {text: 'Git', link: '/tools/git/'},
                     {text: 'Linux', link: '/tools/linux/'},

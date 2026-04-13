@@ -5,6 +5,54 @@
     --knowledge-muted: #475569;
     --knowledge-heading: #172554;
     --knowledge-accent: #ea580c;
+    --knowledge-nav-icon-size: 18px;
+}
+
+.nav-link-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.42rem;
+}
+
+/* 顶部一级导航图标使用统一尺寸，避免不同来源的 SVG 视觉节奏不一致。 */
+.nav-link-label::before {
+    content: '';
+    width: var(--knowledge-nav-icon-size);
+    height: var(--knowledge-nav-icon-size);
+    flex-shrink: 0;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    opacity: 0.9;
+}
+
+.VPNavBarMenuLink:hover .nav-link-label::before,
+.VPNavBarMenuLink.active .nav-link-label::before,
+.VPFlyout:hover .nav-link-label::before,
+.VPFlyout.active .nav-link-label::before {
+    transform: translateY(-1px);
+    opacity: 1;
+}
+
+.nav-link-label--home::before {
+    background-image: url('https://api.iconify.design/material-symbols:home-rounded.svg?color=%23172554');
+}
+
+.nav-link-label--programming::before {
+    background-image: url('https://api.iconify.design/material-symbols:code-rounded.svg?color=%23172554');
+}
+
+.nav-link-label--cs-basic::before {
+    background-image: url('https://api.iconify.design/material-symbols:memory-rounded.svg?color=%23172554');
+}
+
+.nav-link-label--bigdata::before {
+    background-image: url('https://api.iconify.design/material-symbols:database-rounded.svg?color=%23172554');
+}
+
+.nav-link-label--tools::before {
+    background-image: url('https://api.iconify.design/material-symbols:build-rounded.svg?color=%23172554');
 }
 
 .reading-time-card {
@@ -263,6 +311,11 @@
 }
 
 @media (max-width: 768px) {
+    .nav-link-label::before {
+        width: 17px;
+        height: 17px;
+    }
+
     .module-header,
     .home-module-card {
         grid-template-columns: 1fr;
