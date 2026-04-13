@@ -1,4 +1,9 @@
-# 计算机基础
+<ModuleHeader
+  type="cs-basic"
+  title="计算机基础"
+  tagline="Computer Science Basics"
+  description="围绕算法、计组、操作系统、网络与数据库建立系统化认知，为所有工程实践提供稳定的底层支撑。"
+/>
 
 ## 栏目定位
 
@@ -11,6 +16,10 @@
 - [操作系统](/cs-basic/os/)
 - [计算机网络](/cs-basic/network/)
 - [数据库基础](/cs-basic/database/)
+
+## 起步文章
+
+- [数据结构入门：数组、链表与栈队列](/cs-basic/algorithm/数据结构入门：数组、链表与栈队列)
 
 ## 推荐阅读顺序
 

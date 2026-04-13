@@ -1,4 +1,9 @@
-# 大数据
+<ModuleHeader
+  type="bigdata"
+  title="大数据"
+  tagline="Big Data"
+  description="围绕离线与实时计算平台、数仓建模与湖仓体系，构建从组件到架构的整体理解。"
+/>
 
 ## 栏目定位
 
@@ -14,6 +19,10 @@
 - [HBase](/bigdata/hbase/)
 - [数仓建模](/bigdata/warehouse/)
 - [湖仓体系](/bigdata/lakehouse/)
+
+## 起步文章
+
+- [大数据平台基础分层与组件职责](/bigdata/hadoop/大数据平台基础分层与组件职责)
 
 ## 推荐阅读顺序
 

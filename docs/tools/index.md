@@ -1,4 +1,9 @@
-# 开发工具
+<ModuleHeader
+  type="tools"
+  title="开发工具"
+  tagline="Developer Toolkit"
+  description="将环境搭建、Git 协作、容器化与构建链路整理成可复用的日常工具手册，减少重复踩坑。"
+/>
 
 ## 栏目定位
 
@@ -14,6 +19,10 @@
 - [IDE 配置](/tools/ide/)
 - [环境搭建](/tools/setup/)
 - [常用脚本](/tools/scripts/)
+
+## 起步文章
+
+- [Git 日常协作最小工作流](/tools/git/Git日常协作最小工作流)
 
 ## 推荐阅读顺序
 
