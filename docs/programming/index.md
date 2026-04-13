@@ -1,4 +1,9 @@
-# 编程语言
+<ModuleHeader
+  type="programming"
+  title="编程语言"
+  tagline="Programming"
+  description="从常用语言语法、标准库到工程实践，逐步沉淀成可检索、可对比、可复用的语言知识体系。"
+/>
 
 ## 栏目定位
 
@@ -12,6 +17,10 @@
 - [JavaScript / TypeScript](/programming/js-ts/)
 - [SQL](/programming/sql/)
 - [Shell](/programming/shell/)
+
+## 起步文章
+
+- [Java 项目基础模块拆分](/programming/java/Java项目基础模块拆分)
 
 ## 推荐阅读顺序
 

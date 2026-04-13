@@ -12,6 +12,12 @@ const programmingSidebar = [
             {text: 'SQL', link: '/programming/sql/'},
             {text: 'Shell', link: '/programming/shell/'}
         ]
+    },
+    {
+        text: '起步文章',
+        items: [
+            {text: 'Java 项目基础模块拆分', link: '/programming/java/Java项目基础模块拆分'}
+        ]
     }
 ]
 
@@ -25,6 +31,12 @@ const csBasicSidebar = [
             {text: '操作系统', link: '/cs-basic/os/'},
             {text: '计算机网络', link: '/cs-basic/network/'},
             {text: '数据库基础', link: '/cs-basic/database/'}
+        ]
+    },
+    {
+        text: '起步文章',
+        items: [
+            {text: '数据结构入门：数组、链表与栈队列', link: '/cs-basic/algorithm/数据结构入门：数组、链表与栈队列'}
         ]
     },
     {
@@ -49,6 +61,12 @@ const bigdataSidebar = [
             {text: '数仓建模', link: '/bigdata/warehouse/'},
             {text: '湖仓体系', link: '/bigdata/lakehouse/'}
         ]
+    },
+    {
+        text: '起步文章',
+        items: [
+            {text: '大数据平台基础分层与组件职责', link: '/bigdata/hadoop/大数据平台基础分层与组件职责'}
+        ]
     }
 ]
 
@@ -65,6 +83,12 @@ const toolsSidebar = [
             {text: 'IDE 配置', link: '/tools/ide/'},
             {text: '环境搭建', link: '/tools/setup/'},
             {text: '常用脚本', link: '/tools/scripts/'}
+        ]
+    },
+    {
+        text: '起步文章',
+        items: [
+            {text: 'Git 日常协作最小工作流', link: '/tools/git/Git日常协作最小工作流'}
         ]
     }
 ]
