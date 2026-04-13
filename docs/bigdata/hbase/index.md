@@ -1,5 +1,14 @@
 # HBase
 
-## 主题说明
+HBase 适合海量稀疏数据的随机读写，真正决定效果的是 RowKey 设计、读写路径和热点控制。
 
-这里记录 HBase 数据模型、读写流程、存储结构与使用场景。
+## 核心文章
+
+- [HBase数据模型与RowKey设计](/bigdata/hbase/HBase数据模型与RowKey设计)
+- [HBase读写路径与热点规避](/bigdata/hbase/HBase读写路径与热点规避)
+
+## 关注重点
+
+- 数据模型与 RowKey 设计
+- 读写路径
+- 热点规避与表设计
