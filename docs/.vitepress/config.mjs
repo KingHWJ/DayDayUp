@@ -74,6 +74,10 @@ export default defineConfig({
     description: '按主题沉淀编程、基础学科、大数据与开发工具笔记',
     lang: 'zh-CN',
     locale: 'zh-CN',
+    head: [
+        ['meta', { name: 'theme-color', content: '#0066cc' }],
+        ['link', { rel: 'icon', href: '/logo.svg', type: 'image/svg+xml' }]
+    ],
     vite: {
         server: {
             watch: {
@@ -84,6 +88,12 @@ export default defineConfig({
         }
     },
     themeConfig: {
+        logo: '/logo.svg',
+        siteTitle: '老杭的知识库',
+        outline: {
+            level: [2, 3],
+            label: '本页导航'
+        },
         nav: [
             {text: '首页', link: '/'},
             {
@@ -151,15 +161,17 @@ export default defineConfig({
         search: {
             provider: 'local'
         },
-        outline: {
-            label: '本页导航'
-        },
         docFooter: {
             prev: '上一篇',
             next: '下一篇'
         },
         lastUpdated: {
             text: '最近更新于'
+        },
+        footer: {
+            message: '基于 VitePress 构建的个人知识库',
+            copyright: 'Copyright © 2024-present'
         }
-    }
+    },
+    appearance: 'dark'
 })
