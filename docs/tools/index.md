@@ -5,27 +5,23 @@
   description="将环境搭建、Git 协作、容器化与构建链路整理成可复用的日常工具手册，减少重复踩坑。"
 />
 
-## 栏目定位
+<SectionTitle title="主题地图" variant="tool" />
 
-这里收纳日常开发离不开的工具链、环境配置、构建方式和脚本经验，目标是把零散经验沉淀成可复用清单。
+<div class="topic-grid">
+  <a class="topic-card" href="/tools/git/"><strong>Git</strong><span>分支协作、提交规范、冲突处理与回滚</span></a>
+  <a class="topic-card" href="/tools/linux/"><strong>Linux</strong><span>命令行基础、进程管理、日志排查和系统操作</span></a>
+  <a class="topic-card" href="/tools/docker/"><strong>Docker</strong><span>镜像、容器、网络、数据卷与部署实践</span></a>
+  <a class="topic-card" href="/tools/kubernetes/"><strong>Kubernetes</strong><span>核心资源对象、部署流程和常见排障</span></a>
+  <a class="topic-card" href="/tools/build-tools/"><strong>Maven / Gradle</strong><span>依赖管理、构建流程与 Java 工程配置</span></a>
+  <a class="topic-card" href="/tools/setup/"><strong>环境搭建</strong><span>本地 SDK、命令行工具与开发环境安装</span></a>
+</div>
 
-## 当前专题
+<SectionTitle title="精选文章" variant="spark" />
 
-- [Git](/tools/git/)
-- [Linux](/tools/linux/)
-- [Docker](/tools/docker/)
-- [Kubernetes](/tools/kubernetes/)
-- [Maven / Gradle](/tools/build-tools/)
-- [IDE 配置](/tools/ide/)
-- [环境搭建](/tools/setup/)
-- [常用脚本](/tools/scripts/)
-
-## 起步文章
-
-- [Git 日常协作最小工作流](/tools/git/Git日常协作最小工作流)
-
-## 推荐阅读顺序
-
-1. 优先整理 Git、Linux 与环境搭建，提升日常效率。
-2. 再补容器化和构建工具，完善工程链路。
-3. 最后沉淀 IDE 配置与脚本，减少重复劳动。
+<div class="article-grid article-grid--single">
+  <a class="article-card" href="/tools/git/Git日常协作最小工作流">
+    <span class="article-card__badge">Git</span>
+    <h3>Git 日常协作最小工作流</h3>
+    <p>用最少的步骤建立稳定的团队协作节奏，把同步、分支、提交和合并流程固定下来。</p>
+  </a>
+</div>

@@ -4,6 +4,7 @@ import type {Theme} from 'vitepress'
 import ReadingTime from './components/ReadingTime.vue'
 import ModuleHeader from './components/ModuleHeader.vue'
 import HomeModuleGrid from './components/HomeModuleGrid.vue'
+import SectionTitle from './components/SectionTitle.vue'
 import './custom.css'
 
 export default {
@@ -17,5 +18,6 @@ export default {
         DefaultTheme.enhanceApp?.({app})
         app.component('ModuleHeader', ModuleHeader)
         app.component('HomeModuleGrid', HomeModuleGrid)
+        app.component('SectionTitle', SectionTitle)
     }
 } satisfies Theme

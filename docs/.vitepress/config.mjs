@@ -2,7 +2,7 @@ import {defineConfig} from 'vitepress'
 
 const programmingSidebar = [
     {
-        text: '编程语言总览',
+        text: '编程语言',
         items: [
             {text: '栏目首页', link: '/programming/'},
             {text: 'Java', link: '/programming/java/'},
@@ -14,16 +14,16 @@ const programmingSidebar = [
         ]
     },
     {
-        text: '起步文章',
+        text: 'Java',
         items: [
-            {text: 'Java 项目基础模块拆分', link: '/programming/java/Java项目基础模块拆分'}
+            {text: '项目基础模块拆分', link: '/programming/java/Java项目基础模块拆分'}
         ]
     }
 ]
 
 const csBasicSidebar = [
     {
-        text: '计算机基础总览',
+        text: '计算机基础',
         items: [
             {text: '栏目首页', link: '/cs-basic/'},
             {text: '数据结构与算法', link: '/cs-basic/algorithm/'},
@@ -34,13 +34,13 @@ const csBasicSidebar = [
         ]
     },
     {
-        text: '起步文章',
+        text: '数据结构与算法',
         items: [
-            {text: '数据结构入门：数组、链表与栈队列', link: '/cs-basic/algorithm/数据结构入门：数组、链表与栈队列'}
+            {text: '数组、链表与栈队列', link: '/cs-basic/algorithm/数据结构入门：数组、链表与栈队列'}
         ]
     },
     {
-        text: '现有笔记',
+        text: '计算机组成原理',
         items: [
             {text: '计算机组成原理笔记', link: '/cs-basic/organization/计算机组成原理笔记'}
         ]
@@ -49,7 +49,7 @@ const csBasicSidebar = [
 
 const bigdataSidebar = [
     {
-        text: '大数据总览',
+        text: '大数据',
         items: [
             {text: '栏目首页', link: '/bigdata/'},
             {text: 'Hadoop', link: '/bigdata/hadoop/'},
@@ -63,16 +63,16 @@ const bigdataSidebar = [
         ]
     },
     {
-        text: '起步文章',
+        text: 'Hadoop',
         items: [
-            {text: '大数据平台基础分层与组件职责', link: '/bigdata/hadoop/大数据平台基础分层与组件职责'}
+            {text: '平台基础分层与组件职责', link: '/bigdata/hadoop/大数据平台基础分层与组件职责'}
         ]
     }
 ]
 
 const toolsSidebar = [
     {
-        text: '开发工具总览',
+        text: '开发工具',
         items: [
             {text: '栏目首页', link: '/tools/'},
             {text: 'Git', link: '/tools/git/'},
@@ -86,9 +86,9 @@ const toolsSidebar = [
         ]
     },
     {
-        text: '起步文章',
+        text: 'Git',
         items: [
-            {text: 'Git 日常协作最小工作流', link: '/tools/git/Git日常协作最小工作流'}
+            {text: '日常协作最小工作流', link: '/tools/git/Git日常协作最小工作流'}
         ]
     }
 ]
@@ -158,11 +158,10 @@ export default defineConfig({
                     {text: 'Maven / Gradle', link: '/tools/build-tools/'},
                     {text: 'IDE 配置', link: '/tools/ide/'},
                     {text: '环境搭建', link: '/tools/setup/'},
-                    {text: '常用脚本', link: '/tools/scripts/'}
+                    {text: '常用脚本', link: '/tools/scripts/'},
                 ]
             }
         ],
-        // 按栏目前缀匹配侧边栏，后续新增文档时只需要往对应目录追加页面即可。
         sidebar: {
             '/programming/': programmingSidebar,
             '/cs-basic/': csBasicSidebar,
