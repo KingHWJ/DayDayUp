@@ -24,6 +24,10 @@
     <strong>JavaScript / TypeScript</strong>
     <span>前端和 Node 场景都离不开 JavaScript / TypeScript 的语言特性与工程化能力。</span>
   </a>
+  <a class="topic-card" href="/programming/html&css/">
+    <strong>HTML & CSS</strong>
+    <span>前端入门最先要建立的是页面结构、样式规则和常见页面模块的基础感觉。</span>
+  </a>
   <a class="topic-card" href="/programming/sql/">
     <strong>SQL</strong>
     <span>SQL 学习重点不只是写出结果，更要理解连接、聚合和优化背后的代价。</span>
@@ -56,5 +60,10 @@
     <span class="article-card__badge">JavaScript / TypeScript</span>
     <h3>JavaScript执行机制与异步模型</h3>
     <p>从执行上下文、事件循环到 Promise，建立异步代码运行方式的整体理解。</p>
+  </a>
+  <a class="article-card" href="/programming/html&css/快速学习">
+    <span class="article-card__badge">HTML & CSS</span>
+    <h3>30 分钟读懂 HTML + CSS</h3>
+    <p>从页面结构、常用标签、选择器、盒模型到基础模块，快速建立前端入门框架。</p>
   </a>
 </div>

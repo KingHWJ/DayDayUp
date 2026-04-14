@@ -8,6 +8,7 @@ const sidebars = {
                 {text: 'Java', link: '/programming/java/'},
                 {text: 'Python', link: '/programming/python/'},
                 {text: 'Go', link: '/programming/go/'},
+                {text: 'HTML & CSS', link: '/programming/html&css/'},
                 {text: 'JavaScript / TypeScript', link: '/programming/js-ts/'},
                 {text: 'SQL', link: '/programming/sql/'},
                 {text: 'Shell', link: '/programming/shell/'},
@@ -81,6 +82,14 @@ const sidebars = {
             items: [
                 {text: 'Go基础语法与工程布局', link: '/programming/go/Go基础语法与工程布局'},
                 {text: 'Goroutine与Channel入门', link: '/programming/go/Goroutine与Channel入门'},
+            ]
+        }
+    ],
+    '/programming/html&css/': [
+        {
+            text: 'HTML & CSS',
+            items: [
+                {text: '30 分钟读懂 HTML + CSS', link: '/programming/html&css/快速学习'},
             ]
         }
     ],
@@ -326,6 +335,7 @@ export default defineConfig({
                     {text: 'Java', link: '/programming/java/'},
                     {text: 'Python', link: '/programming/python/'},
                     {text: 'Go', link: '/programming/go/'},
+                    {text: 'HTML & CSS', link: '/programming/html&css/'},
                     {text: 'JavaScript / TypeScript', link: '/programming/js-ts/'},
                     {text: 'SQL', link: '/programming/sql/'},
                     {text: 'Shell', link: '/programming/shell/'},
