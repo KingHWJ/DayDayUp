@@ -11,7 +11,6 @@ const sidebars = {
                 {text: 'JavaScript / TypeScript', link: '/programming/js-ts/'},
                 {text: 'SQL', link: '/programming/sql/'},
                 {text: 'Shell', link: '/programming/shell/'},
-                {text: 'Html / Css', link: '/programming/html&css/'},
             ]
         }
     ],
@@ -54,15 +53,6 @@ const sidebars = {
                 {text: 'IDE 配置', link: '/tools/ide/'},
                 {text: '环境搭建', link: '/tools/setup/'},
                 {text: '常用脚本', link: '/tools/scripts/'},
-            ]
-        }
-    ],
-
-    '/programming/html&css/': [
-        {
-            text: 'Html / Css',
-            items: [
-                {text: 'Html基础语法与语义化', link: '/programming/html&css/快速学习'},
             ]
         }
     ],
@@ -349,7 +339,6 @@ export default defineConfig({
                     {text: 'JavaScript / TypeScript', link: '/programming/js-ts/'},
                     {text: 'SQL', link: '/programming/sql/'},
                     {text: 'Shell', link: '/programming/shell/'},
-                    {text: 'Html / Css', link: '/programming/html&css/'},
                 ]
             },
             {
