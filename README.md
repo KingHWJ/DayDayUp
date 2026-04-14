@@ -5,6 +5,7 @@
 ## 当前信息架构
 
 - `docs/programming/`：编程语言
+  - 例如：Java、Python、Go、HTML & CSS、JavaScript / TypeScript
 - `docs/cs-basic/`：计算机基础
 - `docs/bigdata/`：大数据
 - `docs/tools/`：开发工具
